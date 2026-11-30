@@ -2,7 +2,7 @@
 
 <h1 align="center">Thalius Hippocampus</h1>
 
-<p align="center"><b>An expert on your company's documents, for any AI app.</b><br>
+<p align="center"><b>Agentic memory for your company's documents, for any AI app.</b><br>
 A remote MCP server for Claude, ChatGPT, Cursor, VS Code, Codex, Gemini and other agents.</p>
 
 <p align="center">
@@ -11,7 +11,7 @@ A remote MCP server for Claude, ChatGPT, Cursor, VS Code, Codex, Gemini and othe
 <a href="https://kiro.dev/launch/mcp/add?name=hippocampus&config=%7B%22url%22%3A%22https%3A%2F%2Fhippocampus.thalius.ai%2Fmcp%22%7D"><img src="https://kiro.dev/images/add-to-kiro.svg" alt="Add to Kiro" height="32"></a>
 </p>
 
-Turns your company's documents into an expert your AI consults: an LLM-built wiki that answers complex questions across many files, quoting the source of truth with page and link, in a small context. Includes a skill that picks the cheapest tool for each question.
+Agentic memory for company documents: correct answers across large collections, with the same work per question at any size. Look up the exact passage with its page and link, or analyse across many files and get insights, for people and AI agents. Includes a skill that picks the cheapest tool for each question.
 
 **You need a Thalius account. A free account works:** https://hippocampus.thalius.ai/register
 
@@ -30,7 +30,7 @@ Turns your company's documents into an expert your AI consults: an LLM-built wik
 
 ## Why Hippocampus
 
-Your AI is as good as what it can read. Hippocampus gives it your company's documents the way an expert knows them: organised, summarised and exact to the page.
+Your AI is as good as what it can read. Hippocampus is agentic memory for your company's documents: organised, summarised and exact to the page, so the AI reads only the passages it needs.
 
 | Your AI without Hippocampus | Your AI with Hippocampus |
 |---|---|

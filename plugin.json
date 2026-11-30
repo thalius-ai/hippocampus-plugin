@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "thalius-hippocampus",
   "version": "0.2.2",
-  "description": "Turns your company's documents into an expert your AI consults: an LLM-built wiki that answers complex questions across many files, quoting the source of truth with page and link, in a small context. Includes a skill that picks the cheapest tool for each question.",
+  "description": "Agentic memory for company documents: correct answers across large collections, with the same work per question at any size. Look up the exact passage with its page and link, or analyse across many files and get insights, for people and AI agents. Includes a skill that picks the cheapest tool for each question.",
   "author": {
     "name": "Thalius",
     "email": "support@thalius.ai",
@@ -12,16 +12,22 @@
   "repository": "https://github.com/thalius-ai/hippocampus-plugin",
   "license": "MIT",
   "keywords": [
+    "agentic memory",
+    "agent memory",
+    "ai memory",
+    "team memory",
     "company documents",
+    "company knowledge",
     "knowledge base",
-    "company wiki",
     "document search",
-    "cite source",
-    "exact quotes",
+    "rag",
+    "citations",
+    "llm wiki",
     "policies",
     "contracts",
-    "llm wiki",
-    "source of truth",
+    "pdf",
+    "google drive",
+    "onedrive",
     "hippocampus",
     "thalius"
   ],
@@ -29,8 +35,8 @@
     "com.openai": {
       "interface": {
         "displayName": "Thalius Hippocampus",
-        "shortDescription": "An expert on your documents",
-        "longDescription": "Thalius Hippocampus turns your company's documents into an expert your AI can consult. Behind it is an LLM wiki: at import, language models write every document into folders, documents and sections, each with a summary, an outline and the exact text.\n\nVector search cuts documents into chunks and mixes them. It is fast on simple lookups but loses the thread on complex questions and large collections. Hippocampus keeps each document whole, so the answer comes from the right document, section and page.\n\nWith Hippocampus connected, your AI can:\n- answer complex questions across many documents: compare a clause across your contracts, trace a requirement through a specification, check a figure across years of reports;\n- quote the source of truth: each passage with its document, section, page and a link that opens it, and say so when the documents do not cover a question;\n- work in a small context: it reads the few passages it needs, not whole files; finding, opening and reading are free, searching and importing use credits;\n- keep knowledge current: save decisions, meeting notes and new procedures to the workspace when you ask.\n\nWhere teams use it: knowledge systems (policies, procedures, handbooks), business processes (offers, claims and onboarding checked against the current rules), research (one question across every paper and report), engineering (specifications, standards and design decisions a coding agent reads before it writes), legal and finance (the clause or the figure with its page).\n\nYour AI acts as you and sees only the documents you may see. Import PDF, scanned PDF, Word, PowerPoint, Excel, Markdown or text, or sync Google Drive and OneDrive. Encrypted in the EU, documents stored in Finland, each with its own key. Not used to train AI models: every provider we use is on terms that exclude training. A free account works; sign-in is OAuth, no key to paste.",
+        "shortDescription": "Agentic memory for documents",
+        "longDescription": "Thalius Hippocampus is agentic memory for your company's documents. At import, language models write every document into a wiki of folders, documents and sections, each with a summary, an outline and the exact text. The result: correct answers across large collections, with the same work per question however large the collection grows.\n\nVector search cuts documents into chunks and mixes them. It is fast on simple lookups but loses the thread on complex questions and large collections. Hippocampus keeps each document whole, so the answer comes from the right document, section and page.\n\nWith Hippocampus connected, your AI can:\n- answer complex questions across many documents: compare a clause across your contracts, trace a requirement through a specification, check a figure across years of reports;\n- quote the source of truth: each passage with its document, section, page and a link that opens it, and say so when the documents do not cover a question;\n- work in a small context: it reads the few passages it needs, not whole files; finding, opening and reading are free, searching and importing use credits;\n- keep knowledge current: save decisions, meeting notes and new procedures to the workspace when you ask.\n\nWhere teams use it: knowledge systems (policies, procedures, handbooks), business processes (offers, claims and onboarding checked against the current rules), research (one question across every paper and report), engineering (specifications, standards and design decisions a coding agent reads before it writes), legal and finance (the clause or the figure with its page).\n\nYour AI acts as you and sees only the documents you may see. Import PDF, scanned PDF, Word, PowerPoint, Excel, Markdown or text, or sync Google Drive and OneDrive. Encrypted in the EU, documents stored in Finland, each with its own key. Not used to train AI models: every provider we use is on terms that exclude training. A free account works; sign-in is OAuth, no key to paste.",
         "developerName": "Thalius",
         "category": "Productivity",
         "capabilities": [

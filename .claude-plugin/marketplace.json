@@ -4,12 +4,12 @@
     "name": "Thalius",
     "url": "https://www.thalius.ai"
   },
-  "description": "Thalius plugins: Hippocampus, an expert on your company's documents.",
+  "description": "Thalius plugins: Hippocampus, agentic memory for company documents.",
   "plugins": [
     {
       "name": "thalius-hippocampus",
       "source": "./",
-      "description": "An expert on your company's documents: complex questions across many files, answered with the page.",
+      "description": "Agentic memory for company documents: correct answers across large collections, for AI agents.",
       "category": "productivity",
       "tags": [
         "documents",

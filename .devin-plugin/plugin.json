@@ -1,8 +1,8 @@
 {
   "name": "thalius-hippocampus",
   "displayName": "Thalius Hippocampus",
-  "description": "An expert on your company's documents: complex questions across many files, answered with the page",
-  "shortDescription": "Cited answers from company documents",
+  "description": "Agentic memory for company documents: correct answers across large collections, for AI agents",
+  "shortDescription": "Agentic memory for company documents",
   "homepage": "https://www.thalius.ai/developers/mcp",
   "repository": "https://github.com/thalius-ai/hippocampus-plugin",
   "logo": "assets/icon.png",

@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.thalius/hippocampus",
   "title": "Thalius Hippocampus",
-  "description": "An expert on your company's documents: complex questions across many files, answered with the page.",
+  "description": "Agentic memory for company documents: correct answers across large collections, for AI agents.",
   "version": "0.2.2",
   "websiteUrl": "https://www.thalius.ai/developers/mcp",
   "repository": {

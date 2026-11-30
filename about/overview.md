@@ -1,10 +1,10 @@
 # What Thalius Hippocampus is
 
-Hippocampus turns a company's documents into an expert its AI can consult. People import policies, contracts, procedures, specifications, reports and notes (PDF, scanned PDF, Word, PowerPoint, Excel, Markdown or text), or sync them from Google Drive and OneDrive. Behind it is an LLM wiki: at import, language models write every document into folders, documents and sections, each with a summary, an outline and the exact text.
+Hippocampus is agentic memory for a company's documents. People import policies, contracts, procedures, specifications, reports and notes (PDF, scanned PDF, Word, PowerPoint, Excel, Markdown or text), or sync them from Google Drive and OneDrive. Behind it is an LLM wiki: at import, language models write every document into folders, documents and sections, each with a summary, an outline and the exact text.
 
 Vector search cuts documents into chunks and mixes them. It is fast on simple lookups but loses the thread on complex questions and large collections. Hippocampus keeps each document whole, so an answer comes from the right document, section and page, and the AI reads a few passages instead of whole files.
 
-This plugin connects an AI assistant to that expert over the Model Context Protocol (MCP). The assistant answers from the company's source of truth and quotes the passage it used, with the page and a link that opens it.
+This plugin connects an AI assistant to that memory over the Model Context Protocol (MCP). The assistant answers from the company's source of truth and quotes the passage it used, with the page and a link that opens it.
 
 ## Who it is for
 
