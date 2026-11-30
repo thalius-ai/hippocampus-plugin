@@ -1,5 +1,6 @@
 {
   "name": "thalius-hippocampus",
+  "displayName": "Thalius Hippocampus",
   "description": "An expert on your company's documents: complex questions across many files, answered with the page.",
   "version": "0.2.2",
   "author": {
@@ -23,5 +24,10 @@
     "hippocampus",
     "thalius"
   ],
-  "logo": "assets/icon.svg"
+  "logo": "assets/icon.svg",
+  "mcpServers": {
+    "hippocampus": {
+      "url": "https://hippocampus.thalius.ai/mcp"
+    }
+  }
 }
