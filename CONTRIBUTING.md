@@ -14,7 +14,8 @@ Before a store submission:
 
 | Check | Command or step |
 |---|---|
-| Claude manifest | `claude plugin validate --strict .` |
+| Claude marketplace | `claude plugin validate --strict .` |
+| Claude plugin (the folder submitted to Anthropic's plugin directory) | `claude plugin validate --strict plugins/thalius-hippocampus` |
 | Antigravity manifest | `agy plugin validate --json` |
 | Gemini gallery | the repository topic `gemini-cli-extension` |
 | OpenAI review | `review.demo_recording_url` added to `plugin.json` once the demo video exists |

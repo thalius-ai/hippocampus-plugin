@@ -31,7 +31,7 @@
     "hippocampus",
     "thalius"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.thalius.ai/developers/mcp",
   "supportUrl": "https://www.thalius.ai/company",
   "privacyPolicyUrl": "https://www.thalius.ai/legal/privacy",

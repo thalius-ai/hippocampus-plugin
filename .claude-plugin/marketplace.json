@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "thalius-hippocampus",
-      "source": "./",
+      "source": "./plugins/thalius-hippocampus",
       "description": "Agentic memory for company documents: correct answers across large collections, for AI agents.",
       "category": "productivity",
       "tags": [
