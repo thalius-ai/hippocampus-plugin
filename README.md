@@ -9,6 +9,7 @@ A remote MCP server for Claude, ChatGPT, Cursor, VS Code, Codex, Gemini and othe
 <a href="https://cursor.com/install-mcp?name=hippocampus&config=eyJ1cmwiOiJodHRwczovL2hpcHBvY2FtcHVzLnRoYWxpdXMuYWkvbWNwIn0="><img src="https://cursor.com/deeplink/mcp-install-dark.svg" alt="Add to Cursor" height="32"></a>
 <a href="https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522hippocampus%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fhippocampus.thalius.ai%252Fmcp%2522%257D"><img src="https://img.shields.io/badge/VS_Code-Install_Server-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Install in VS Code" height="32"></a>
 <a href="https://kiro.dev/launch/mcp/add?name=hippocampus&config=%7B%22url%22%3A%22https%3A%2F%2Fhippocampus.thalius.ai%2Fmcp%22%7D"><img src="https://kiro.dev/images/add-to-kiro.svg" alt="Add to Kiro" height="32"></a>
+<a href="https://glama.ai/mcp/connectors/ai.thalius/hippocampus"><img src="https://glama.ai/mcp/connectors/ai.thalius/hippocampus/badges/score.svg" alt="Thalius Hippocampus MCP connector on Glama" height="32"></a>
 </p>
 
 Agentic memory for company documents: correct answers across large collections, with the same work per question at any size. Look up the exact passage with its page and link, or analyse across many files and get insights, for people and AI agents. Includes a skill that picks the cheapest tool for each question.
